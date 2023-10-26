@@ -145,6 +145,12 @@ Microsoft publishes Active Directory Service Interfaces (ADSI) with a set of Com
 * When we create the first domain in the AD, it creates the FOREST
 * The first domain becomes the forest ROOT domain
 
+```mermaid
+graph TD;
+  cloud.local<-->supportcloud.local;
+  cloud.local<-->trainingcloud.local;
+```
+
 ## New AD service version?
 
 * new features are bound to the forest and domain functional levels
@@ -166,6 +172,13 @@ Microsoft publishes Active Directory Service Interfaces (ADSI) with a set of Com
 
 * when we create a DC, some default OS are created : users, computers, and domain controllers
 * An OU helps to apply group policies to a selected group of objects
+
+```mermaid
+graph TD;
+  rootOU-->Georgia;
+  Georgia-->Atlanta
+  Georgia-->Cummings;
+```
 
 ## Physical components
 ### Domain controller Server
